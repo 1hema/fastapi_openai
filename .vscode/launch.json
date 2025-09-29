@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "FastAPI (Uvicorn)",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "fastapi_app.main:app",
+        "--reload"
+      ],
+      "jinja": true,
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
